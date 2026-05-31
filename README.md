@@ -8,13 +8,15 @@ LeafDB is a SQLite-inspired embedded database engine built from scratch in Pytho
 It stores data in a single `.db` file, uses fixed-size pages, provides B-tree indexed lookups,
 and includes a SQL-like CLI with WAL-backed transactions.
 
-## Why This Is a Strong GitHub Demo
+LeafDB is a SQLite-inspired database engine built from scratch. The goal of the project is to learn how real databases work internally by creating the core components that store, organize, and retrieve data. Instead of using an existing database library, LeafDB implements its own storage system, indexing structures, query processing, and file format.
 
-- Impressive: storage engine + B-tree + parser + WAL + CLI
-- Finishable: focused SQL subset and practical architecture
-- Useful: persistent local app data without external server
-- Understandable: clean module boundaries and small codebase
-- Demo-ready: simple shell commands and reproducible tests
+LeafDB stores data inside a custom database file on disk. Information is saved in fixed-size pages, which makes it easier to manage large amounts of data efficiently. When the database is reopened, previously stored data remains available without needing to be recreated.
+
+To organize records, LeafDB uses B-tree data structures. B-trees are commonly used in modern database systems because they allow data to be searched, inserted, and updated quickly, even as the database grows. This helps keep performance consistent when working with large tables.
+
+The project includes a SQL-like query system that allows users to create tables, insert data, update records, delete rows, and perform searches. Queries are processed through a parser and execution engine that translate commands into actions performed by the database.
+
+LeafDB also supports indexing to improve query performance. Indexes allow the database to find specific records much faster than scanning an entire table. As more data is added, indexes become increasingly important for maintaining efficient searches.
 
 ## Features
 
