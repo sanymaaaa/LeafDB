@@ -1,5 +1,9 @@
 ﻿# PebbleDB
 
+[![CI](https://github.com/sanymaaaa/PebbleDB/actions/workflows/ci.yml/badge.svg)](https://github.com/sanymaaaa/PebbleDB/actions/workflows/ci.yml)
+[![Release](https://github.com/sanymaaaa/PebbleDB/actions/workflows/release.yml/badge.svg)](https://github.com/sanymaaaa/PebbleDB/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 PebbleDB is a SQLite-inspired embedded database engine built from scratch in Python.
 It stores data in a single `.db` file, uses fixed-size pages, provides B-tree indexed lookups,
 and includes a SQL-like CLI with WAL-backed transactions.
@@ -30,6 +34,13 @@ and includes a SQL-like CLI with WAL-backed transactions.
 - Secondary equality indexes
 - Interactive shell (`pebbledb`)
 
+## GitHub Project Quality
+
+- CI test matrix on Python 3.10-3.13
+- Tag-triggered release automation
+- Issue templates and pull request template
+- Community files: contributing, support, security, conduct
+
 ## Architecture
 
 ```mermaid
@@ -47,10 +58,10 @@ flowchart TD
 
 ```bash
 cd PebbleDB
-python -m venv .venv
+py -m venv .venv
 .venv\Scripts\activate
-pip install -e . pytest
-pytest
+py -m pip install -e . pytest
+py -m pytest
 pebbledb demo.db
 ```
 

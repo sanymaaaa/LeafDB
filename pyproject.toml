@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "pebbledb"
 version = "0.1.0"
 description = "SQLite-inspired embedded DB engine in pure Python"
