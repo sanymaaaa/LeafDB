@@ -7,16 +7,16 @@ from .engine import Database
 
 
 def main():
-    parser = argparse.ArgumentParser(description="PebbleDB shell")
-    parser.add_argument("db", nargs="?", default="pebble.db")
+    parser = argparse.ArgumentParser(description="LeafDB shell")
+    parser.add_argument("db", nargs="?", default="leaf.db")
     args = parser.parse_args()
 
     db = Database(args.db)
-    print(f"PebbleDB connected: {args.db}")
+    print(f"LeafDB connected: {args.db}")
     print("Type SQL statements, .exit to quit")
     try:
         while True:
-            line = input("pebbledb> ").strip()
+            line = input("leafdb> ").strip()
             if not line:
                 continue
             if line in {".exit", ".quit"}:
@@ -35,3 +35,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

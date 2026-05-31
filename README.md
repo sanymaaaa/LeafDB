@@ -1,10 +1,10 @@
-﻿# PebbleDB
+﻿# LeafDB
 
-[![CI](https://github.com/sanymaaaa/PebbleDB/actions/workflows/ci.yml/badge.svg)](https://github.com/sanymaaaa/PebbleDB/actions/workflows/ci.yml)
-[![Release](https://github.com/sanymaaaa/PebbleDB/actions/workflows/release.yml/badge.svg)](https://github.com/sanymaaaa/PebbleDB/actions/workflows/release.yml)
+[![CI](https://github.com/sanymaaaa/LeafDB/actions/workflows/ci.yml/badge.svg)](https://github.com/sanymaaaa/LeafDB/actions/workflows/ci.yml)
+[![Release](https://github.com/sanymaaaa/LeafDB/actions/workflows/release.yml/badge.svg)](https://github.com/sanymaaaa/LeafDB/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-PebbleDB is a SQLite-inspired embedded database engine built from scratch in Python.
+LeafDB is a SQLite-inspired embedded database engine built from scratch in Python.
 It stores data in a single `.db` file, uses fixed-size pages, provides B-tree indexed lookups,
 and includes a SQL-like CLI with WAL-backed transactions.
 
@@ -32,7 +32,7 @@ and includes a SQL-like CLI with WAL-backed transactions.
   - `BEGIN`, `COMMIT`, `ROLLBACK`
 - WAL journal with startup recovery replay
 - Secondary equality indexes
-- Interactive shell (`pebbledb`)
+- Interactive shell (`leafdb`)
 
 ## GitHub Project Quality
 
@@ -57,12 +57,12 @@ flowchart TD
 ## Quick Start
 
 ```bash
-cd PebbleDB
+cd LeafDB
 py -m venv .venv
 .venv\Scripts\activate
 py -m pip install -e . pytest
 py -m pytest
-pebbledb demo.db
+leafdb demo.db
 ```
 
 ## Demo Session
@@ -82,11 +82,11 @@ SELECT * FROM users WHERE id=1;
 
 ## Repository Layout
 
-- `pebbledb/pager.py`: page manager, file header, LRU cache
-- `pebbledb/btree.py`: B-tree nodes, inserts, splits, lookups
-- `pebbledb/sql.py`: SQL subset parser
-- `pebbledb/engine.py`: execution engine, indexes, WAL transactions
-- `pebbledb/cli.py`: interactive shell
+- `leafdb/pager.py`: page manager, file header, LRU cache
+- `leafdb/btree.py`: B-tree nodes, inserts, splits, lookups
+- `leafdb/sql.py`: SQL subset parser
+- `leafdb/engine.py`: execution engine, indexes, WAL transactions
+- `leafdb/cli.py`: interactive shell
 - `tests/test_engine.py`: correctness tests
 
 ## Roadmap
@@ -97,3 +97,4 @@ SELECT * FROM users WHERE id=1;
 - multi-table root catalogs
 - stronger WAL checkpointing semantics
 - benchmarks and fuzzing
+

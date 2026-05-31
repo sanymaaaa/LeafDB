@@ -1,4 +1,4 @@
-﻿from pebbledb.engine import Database
+﻿from leafdb.engine import Database
 
 
 def test_create_insert_select(tmp_path):

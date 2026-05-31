@@ -1,6 +1,6 @@
-﻿# Contributing to PebbleDB
+﻿# Contributing to LeafDB
 
-Thanks for your interest in PebbleDB.
+Thanks for your interest in LeafDB.
 
 ## Dev Setup
 
@@ -15,7 +15,7 @@ Thanks for your interest in PebbleDB.
 
 ## Scope
 
-PebbleDB currently focuses on:
+LeafDB currently focuses on:
 
 - fixed-size page storage
 - B-tree-backed row storage
@@ -23,3 +23,4 @@ PebbleDB currently focuses on:
 - WAL-backed commit/rollback behavior
 
 Please open an issue before major architecture changes.
+

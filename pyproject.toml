@@ -1,12 +1,12 @@
 [project]
-name = "pebbledb"
+name = "leafdb"
 version = "0.1.0"
 description = "SQLite-inspired embedded DB engine in pure Python"
 readme = "README.md"
 requires-python = ">=3.10"
 
 [project.scripts]
-pebbledb = "pebbledb.cli:main"
+leafdb = "leafdb.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
